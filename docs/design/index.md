@@ -1,6 +1,6 @@
 
 ---
-title: Robot Design
+Title: Robot Design
 description: Mechanical, electrical and suction system design
 ---
 
