@@ -1,6 +1,6 @@
 
 ---
-title: Mechanical Design
+Title: Mechanical Design
 description: Mechanical architecture, locomotion, chassis optimisation and interactive 3D CAD model.
 layout: doc
 aside: false
